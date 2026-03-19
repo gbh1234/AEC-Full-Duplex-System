@@ -1,0 +1,9 @@
+numpy
+scipy
+librosa
+soundfile
+pyroomacoustics
+torch
+webrtcvad
+pyaudio
+vosk
